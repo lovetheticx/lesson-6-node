@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "title": "CS2",
+    "genre": "Shooter",
+    "rating": 9.2,
+    "isFree": true
+  },
+  {
+    "id": 2,
+    "title": "Valorant",
+    "genre": "Shooter",
+    "rating": 8.8,
+    "isFree": true
+  },
+  {
+    "id": 3,
+    "title": "Elden Ring",
+    "genre": "RPG",
+    "rating": 9.6,
+    "isFree": false
+  },
+  {
+    "id": 4,
+    "title": "Minecraft",
+    "genre": "Sandbox",
+    "rating": 9.4,
+    "isFree": false
+  },
+  {
+    "id": 5,
+    "title": "Dota 2",
+    "genre": "MOBA",
+    "rating": 8.5,
+    "isFree": true
+  }
+]
